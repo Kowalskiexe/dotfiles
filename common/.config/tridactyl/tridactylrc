@@ -1,0 +1,23 @@
+" General Settings
+set update.lastchecktime 1770240567580
+set update.nag true
+set update.nagwait 7
+set update.lastnaggedversion 1.14.0
+set update.checkintervalsecs 86400
+set configversion 2.0
+set theme mk
+set smoothscroll true
+
+set editorcmd kitty -e tmux new-session nvim
+
+set searchurls.nix https://search.nixos.org/packages?channel=unstable&from=0&size=50&sort=relevance&type=packages&query=
+set searchurls.dk https://www.diki.pl/slownik-angielskiego?q=
+set searchurls.dkn https://www.diki.pl/slownik-niemieckiego?q=
+set searchurls.gh https://github.com/search?q=%s
+set searchurls.ga https://grep.app/search?q=%
+set searchurls.sjp https://sjp.pwn.pl/szukaj/
+set searchurls.mdn https://developer.mozilla.org/en-US/search?q=
+
+
+" For syntax highlighting see https://github.com/tridactyl/vim-tridactyl
+" vim: set filetype=tridactyl
