@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/home/inter/\x2etmux/plugins/tmuxifier/bin\x1e/home/inter/\x2ebin
