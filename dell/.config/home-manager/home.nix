@@ -44,6 +44,7 @@ in
     pkgs.google-chrome
     pkgs.electron
     pkgs.webcord
+    pkgs.discord
     pkgs.pyprland
     pkgs.swww
     pkgs.fcitx5
@@ -87,7 +88,7 @@ in
     pkgs.btop
     pkgs.pnpm
     pkgs.prismlauncher
-    pkgs.poppler_utils
+    pkgs.poppler-utils
     pkgs.graphviz
     pkgs.pavucontrol
     pkgs.mpv
@@ -100,7 +101,7 @@ in
     pkgs.gnumake
     pkgs.php
     pkgs.google-cloud-sdk
-    # pkgs.godot
+    pkgs.godot-mono
     pkgs.cpufetch
     pkgs.code-cursor
     pkgs.quarto
@@ -113,7 +114,6 @@ in
     pkgs.zellij
     pkgs.qbittorrent
     pkgs.rust-analyzer
-    pkgs.heroic
     pkgs.linux-router
     pkgs.lsof
     pkgs.macchanger
@@ -167,6 +167,8 @@ in
     pkgs.eza  # better ls
     pkgs.fd # better find, dependency for pyamble nvim plugin
     pkgs.grip-grab # dependency for pyamble nvim plugin
+    pkgs.pyright
+    pkgs.clang-tools
     pkgs.basedpyright # python lsp
     pkgs.lua-language-server # lua lsp
     pkgs.yaml-language-server # yaml lsp
@@ -181,18 +183,16 @@ in
     pkgs.marp-cli
     pkgs.prometheus-node-exporter
     pkgs.ethtool
-    pkgs.kdePackages.kdenlive
     pkgs.nmap
     pkgs.git-quick-stats
     # pkgs.kicad
     pkgs.timewall
     pkgs.ghostty
-    pkgs.albert
     pkgs.most
     # pkgs.google-cloud-sdk
     pkgs.azure-cli
     pkgs.k9s
-    # pkgs.jetbrains.datagrip  # god bless student's license
+    pkgs.jetbrains.datagrip  # god bless student's license
     pkgs.mkcert
     pkgs.caddy
     pkgs.nss
@@ -201,9 +201,26 @@ in
     pkgs.nms
     pkgs.postgresql
     pkgs.gitleaks
-    pkgs.ghostty
     pkgs.imagemagick
-
+    pkgs.zoxide
+    pkgs.git-filter-repo
+    # pkgs.firebase-tools
+    pkgs.entr
+    pkgs.qalculate-gtk
+    pkgs.ansible
+    pkgs.drawio
+    pkgs.unixtools.netstat
+    pkgs.inkscape
+    pkgs.hey
+    pkgs.feh
+    pkgs.authelia
+    pkgs.fuzzel
+    pkgs.sshfs
+    pkgs.opencode
+    pkgs.csharp-ls
+    pkgs.openldap
+    pkgs.tridactyl-native
+    pkgs.tree
 
     # # It is sometimes useful to fine-tune packages, for example, by applying
     # # overrides. You can do that directly here, just don't forget the
@@ -232,6 +249,7 @@ in
     #   org.gradle.console=verbose
     #   org.gradle.daemon.idletimeout=3600000
     # '';
+    ".local/share/tridactyl/native_main".source = "${pkgs.tridactyl-native}/bin/native_main";
   };
 
   # Home Manager can also manage your environment variables through
