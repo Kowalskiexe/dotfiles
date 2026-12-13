@@ -1,0 +1,30 @@
+#font-family = MonaspiceNe Nerd Font Mono
+#font-family = JetBrainsMonoNL Nerd Font Mono
+#font-family = Ioskeley Mono
+font-family = Iosevka Mono
+font-size = 12
+background-opacity = 0.7
+background-blur = true
+window-colorspace = display-p3
+#window-colorspace = srgb
+mouse-scroll-multiplier = 1
+palette = 0=#14191e
+palette = 1=#b43c2a
+palette = 2=#00c200
+palette = 3=#c7c400
+palette = 4=#2743c7
+palette = 5=#bf3fbd
+palette = 6=#00c5c7
+palette = 7=#c7c7c7
+palette = 8=#686868
+palette = 9=#dd7975
+palette = 10=#57e690
+palette = 11=#ece100
+palette = 12=#a6aaf1
+palette = 13=#e17de1
+palette = 14=#5ffdff
+palette = 15=#ffffff
+
+
+# set true if macos crashes
+window-vsync = false

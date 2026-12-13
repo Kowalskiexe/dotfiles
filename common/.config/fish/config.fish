@@ -16,6 +16,7 @@ if status is-interactive
     alias gp "git push"
     alias gpl "git pull"
     alias gf "git fetch"
+    alias gr "git restore"
 
     atuin init fish | source
     zoxide init fish --cmd cd | source

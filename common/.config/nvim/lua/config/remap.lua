@@ -36,3 +36,9 @@ end
 -- Obsidian
 vim.keymap.set("n", "<Leader>oo", ":ObsidianOpen<CR>", opts)
 vim.keymap.set("n", "<Leader>fo", ":ObsidianSearch<CR>", opts)
+
+vim.keymap.set('n', 'yp', function()
+    local path = vim.fn.expand('%:.')
+    vim.fn.setreg('+', path)
+    print("Copied path: " .. path)
+end, { desc = 'Copy relative file path to clipboard' })

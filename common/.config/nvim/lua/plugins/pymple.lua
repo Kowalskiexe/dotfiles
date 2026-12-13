@@ -44,12 +44,11 @@ return {
                 -- stdpath("data")/pymple.vlog which will typically be at
                 -- `~/.local/share/nvim/pymple.vlog` on unix systems)
                 file = {
-                    enabled = true,
+                    enabled = false,
                     -- the maximum number of lines to keep in the log file (pymple will
                     -- automatically manage this for you so you don't have to worry about
                     -- the log file getting too big)
                     max_lines = 1000,
-                    path = "/home/inter/.local/share/nvim/pymple.vlog"
                 },
                 -- the log level to use
                 -- (one of "trace", "debug", "info", "warn", "error", "fatal")

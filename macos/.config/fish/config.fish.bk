@@ -1,0 +1,32 @@
+if status is-interactive
+    # Commands to run in interactive sessions can go here
+    fish_vi_key_bindings
+    atuin init fish | source
+    direnv hook fish | source
+    zoxide init --cmd cd fish | source
+    starship init fish | source
+
+    alias act 'act --container-architecture linux/amd64'
+
+    alias gs "git status"
+    alias gd "git diff"
+    alias gr "git restore"
+    alias gc "git commit"
+    alias gcm "git commit -m"
+    alias ga "git add"
+
+    alias lg "lazygit"
+    alias lgl "lazygit log"
+end
+
+fish_add_path "$HOME/.local/bin"
+fish_add_path "$HOME/.bin"
+fish_add_path "/opt/homebrew/bin"
+fish_add_path "/opt/podman/bin"
+fish_add_path "/opt/homebrew/share/google-cloud-sdk/bin"
+
+bind --user -M insert \ch accept-autosuggestion
+bind --user -M insert ctrl-y 'y'
+
+set -x NODE_OPTIONS "--max-old-space-size=12288"  # set nodejs max heap size to 12 GB
+set -x KIND_EXPERIMENTAL_PROVIDER podman

@@ -1,0 +1,151 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "title": {
+      "*": "allow"
+    }
+  },
+  "default_agent": "plan",
+  "enabled_providers": [
+    "github-copilot",
+    "ollama",
+    "localhost",
+  ],
+  "formatter": false,
+  "mcp": {
+    "exa": {
+      "enabled": false,
+      "type": "remote",
+      "url": "https://mcp.exa.ai/mcp"
+    },
+    "grep_app": {
+      "type": "remote",
+      "url": "https://mcp.grep.app"
+    },
+  },
+  "permission": {
+    "bash": {
+        // XDDDDDDDDDDDDDDDDD
+      "*": "ask",
+      "* yarn tsc *": "allow",
+      "* yarn workspace *": "allow",
+      "awk *": "allow",
+      "cat *": "allow",
+      "cd *": "allow",
+      "chmod *": "allow",
+      "command *": "allow",
+      "date": "allow",
+      "date *": "allow",
+      "diff *": "allow",
+      "du *": "allow",
+      "echo *": "allow",
+      "false": "allow",
+      "file *": "allow",
+      "find *": "allow",
+      "gh api repos/*/comments *": "allow",
+      "gh api repos/*/reviews *": "allow",
+      "gh pr checks *": "allow",
+      "gh pr diff*": "allow",
+      "gh pr list*": "allow",
+      "gh pr view*": "allow",
+      "gh run list*": "allow",
+      "gh run view*": "allow",
+      "git --no-pager log *": "allow",
+      "git -C * --no-pager log *": "allow",
+      "git -C * branch --contains *": "allow",
+      "git -C * branch --show-current": "allow",
+      "git -C * branch -a": "allow",
+      "git -C * branch -vv": "allow",
+      "git -C * cat-file *": "allow",
+      "git -C * diff*": "allow",
+      "git -C * fetch *": "allow",
+      "git -C * log *": "allow",
+      "git -C * ls-files *": "allow",
+      "git -C * ls-tree *": "allow",
+      "git -C * merge-base *": "allow",
+      "git -C * remote -v": "allow",
+      "git -C * remote show *": "allow",
+      "git -C * rev-parse*": "allow",
+      "git -C * show*": "allow",
+      "git -C * status*": "allow",
+      "git -C * tag -l *": "allow",
+      "git -C * worktree add *": "allow",
+      "git -C * worktree list*": "allow",
+      "git branch --contains *": "allow",
+      "git branch --show-current": "allow",
+      "git branch -a": "allow",
+      "git branch -vv": "allow",
+      "git cat-file *": "allow",
+      "git diff*": "allow",
+      "git fetch *": "allow",
+      "git log *": "allow",
+      "git ls-files *": "allow",
+      "git ls-tree *": "allow",
+      "git merge-base *": "allow",
+      "git remote -v": "allow",
+      "git remote get-url origin*": "allow",
+      "git remote show *": "allow",
+      "git rev-parse*": "allow",
+      "git show*": "allow",
+      "git status*": "allow",
+      "git tag -l *": "allow",
+      "git worktree add *": "allow",
+      "git worktree list*": "allow",
+      "grep *": "allow",
+      "head *": "allow",
+      "helm lint *": "allow",
+      "helm template *": "allow",
+      "helm version *": "allow",
+      "jira issue view*": "allow",
+      "jira view*": "allow",
+      "jq *": "allow",
+      "ls *": "allow",
+      "make *": "allow",
+      "mkdir *": "allow",
+      "pip show*": "allow",
+      "pwd *": "allow",
+      "pytest *": "allow",
+      "python *": "allow",
+      "python3 *": "allow",
+      "read *": "allow",
+      "rg *": "allow",
+      "sed -n *": "allow",
+      "sor *": "allow",
+      "sort *": "allow",
+      "tail *": "allow",
+      "true": "allow",
+      "uname": "allow",
+      "uname *": "allow",
+      "wc *": "allow",
+      "which *": "allow",
+      "xargs *": "allow",
+      "yarn tsc*": "allow"
+    },
+    "external_directory": {
+      "/root/.local/share/opencode/**": "allow",
+      "/tmp/**": "allow",
+      "~/.config/nvim/**": "allow",
+      "~/.config/opencode/**": "allow",
+      "~/Dev/**": "allow"
+    },
+  },
+  "provider": {
+    "localhost": {
+      "models": {
+        "google/gemma-4-E4B-it-qat-q4_0-gguf": {
+          "name": "google/gemma-4-E4B-it-qat-q4_0-gguf"
+        },
+        "unsloth/Qwen3.6-35B-A3B-GGUF:UD-IQ1_M": {
+          "name": "unsloth/Qwen3.6-35B-A3B-GGUF:UD-IQ1_M"
+        }
+      },
+      "name": "localhost",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      }
+    }
+  },
+  "share": "disabled",
+  "small_model": "github-copilot/gpt-5-mini"
+}
